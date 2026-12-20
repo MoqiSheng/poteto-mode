@@ -6,21 +6,21 @@
 
 ### Antigravity
 ```bash
-git clone https://github.com/<your-username>/poteto-mode.git ~/.gemini/config/skills/poteto-mode
+git clone https://github.com/MoqiSheng/poteto-mode.git ~/.gemini/config/skills/poteto-mode
 ```
 *(Windows PowerShell)*:
 ```powershell
-git clone https://github.com/<your-username>/poteto-mode.git "$HOME\.gemini\config\skills\poteto-mode"
+git clone https://github.com/MoqiSheng/poteto-mode.git "$HOME\.gemini\config\skills\poteto-mode"
 ```
 
 ### Codex
 ```bash
-git clone https://github.com/<your-username>/poteto-mode.git ~/.codex/skills/poteto-mode
+git clone https://github.com/MoqiSheng/poteto-mode.git ~/.codex/skills/poteto-mode
 ```
 
 ### Claude Code
 ```bash
-git clone https://github.com/<your-username>/poteto-mode.git ~/.claude/skills/poteto-mode
+git clone https://github.com/MoqiSheng/poteto-mode.git ~/.claude/skills/poteto-mode
 ```
 
 ## 目录结构（按需渐进加载）
